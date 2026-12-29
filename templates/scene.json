@@ -1,0 +1,19 @@
+{
+  "prompt": "Đồng hồ bỏ túi bằng đồng cũ trên bàn gỗ của thợ đồng hồ. Trong nắng xiên, kim giây đỏ lướt qua số XII giữa những hạt bụi, vạch giờ sáng màu ngọc.",
+  "hands": false,
+  "dial": [
+    0.008,
+    0.046,
+    0.068
+  ],
+  "lume": [
+    0.12,
+    0.82,
+    0.79
+  ],
+  "needle": [
+    228,
+    42,
+    19
+  ]
+}

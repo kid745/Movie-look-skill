@@ -1,0 +1,6 @@
+Chủ đề =
+Thời lượng (giây) =
+Tỉ lệ khung =
+Phong cách sáng/màu =
+Góc máy =
+Điểm nhấn cuối =
